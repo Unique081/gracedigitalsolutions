@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Grace Digital Solutions</title>
+  <meta name="description" content="Contact Grace Digital Solutions or request a quote for your website, app, design or video project.">
+  <meta name="theme-color" content="#6d28d9">
+  <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-head"><div class="wrap"><h1>Contact us</h1><p>Tell us what you need and we will get back to you with a clear quote.</p></div></section>
+    <section>
+      <div class="wrap two">
+        <div data-reveal>
+          <h2>Talk to us</h2>
+          <p class="lead">Call or message us any time, or fill in the form and we will respond.</p>
+          <p><a class="btn" href="tel:+2348138093266" data-call>Call +234 813 809 3266</a></p>
+          <p><a class="btn btn-light" style="border-color:var(--p6)" href="https://wa.me/2348138093266">Chat on WhatsApp</a></p>
+        </div>
+        <form class="card" id="quote" data-quote>
+          <h3>Request a quote</h3>
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
+          <label>Email (optional)<input name="email" type="email" autocomplete="email"></label>
+          <label>Service needed
+            <select name="service" required>
+              <option value="">Choose a service</option>
+              <option>Website development</option><option>App development</option><option>Graphic design</option>
+              <option>Advert videos</option><option>Automation</option><option>Social media management</option><option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Tell us about your project<textarea name="message" rows="4" required></textarea></label>
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" type="submit">Send my request</button>
+          <p class="ok" id="form-ok" hidden>Thank you. WhatsApp has opened with your details. Press send to complete your request.</p>
+        </form>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap" data-reveal>
+        <h2>Ready to get started?</h2>
+        <p>Tell us what you need and we will send you a clear quote.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="contact.html#quote">Get a Quote Now</a>
+          <a class="btn btn-ghost" href="https://wa.me/2348138093266">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/config.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.111.0/dist/umd/supabase.js"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/data.js"></script>
+</body>
+</html>
